@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; --paper: #faf6ee; --ink: #22302b; --quiet: #5c6a64; --line: #d9d1c1; }
+@media (prefers-color-scheme: dark) { :root { --paper: #22302b; --ink: #f3ebdc; --quiet: #b3bfb8; --line: #43544d; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.65 -apple-system, "PingFang SC", "PingFang TC", "Noto Sans CJK SC", sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 20px 72px; }
+nav { display: flex; gap: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+a { color: inherit; }
+section { padding-top: 28px; }
+section + section { margin-top: 44px; border-top: 1px solid var(--line); }
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 4px; }
+h2 { font-size: 18px; margin: 28px 0 4px; }
+p { margin: 8px 0; }
+.date { color: var(--quiet); font-size: 15px; }
